@@ -145,6 +145,24 @@
         "part1": { "result": 1713, "type": "int" },
         "part2": { "result": 502, "type": "int" }
       }
+    },
+    "12": {
+      "sample_1": {
+        "file": "data/samples/21/12_sample_1.txt",
+        "part1": { "result": 19, "type": "int" },
+        "part2": { "result": 103, "type": "int" }
+      },
+      "sample_2": {
+        "file": "data/samples/21/12_sample_2.txt",
+        "part1": { "result": 226, "type": "int" },
+        "part2": { "result": 3509, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/21/12.txt",
+        "part1": { "result": 4186, "type": "int" },
+        "part2": { "result": 92111, "type": "int" }
+      }
     }
   },
   "22": {

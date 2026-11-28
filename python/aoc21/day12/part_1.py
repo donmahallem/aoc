@@ -1,7 +1,7 @@
 import sys
 import typing
 
-from .shared import  END, parse_input, START
+from .shared import END, START, parse_input
 
 
 def Part1(input_data: typing.TextIO) -> int:

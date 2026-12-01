@@ -2,7 +2,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Final
 
-SUPPORTED_YEARS: Final[tuple[int, ...]] = (21, 22, 23, 24, 25)
+SUPPORTED_YEARS: Final[tuple[int, ...]] = (21, 22, 23, 24, 25, 26)
 
 SUPPORTED_DAYS: Final[tuple[int, ...]] = tuple(range(1, 26))
 

@@ -10,6 +10,7 @@ import (
 	"github.com/donmahallem/aoc/go/aoc23"
 	"github.com/donmahallem/aoc/go/aoc24"
 	"github.com/donmahallem/aoc/go/aoc25"
+	"github.com/donmahallem/aoc/go/aoc26"
 	"github.com/donmahallem/aoc/go/aoc_utils"
 )
 
@@ -30,6 +31,7 @@ func NewSolver() *Solver {
 	aoc23.RegisterParts(&partRegistry)
 	aoc24.RegisterParts(&partRegistry)
 	aoc25.RegisterParts(&partRegistry)
+	aoc26.RegisterParts(&partRegistry)
 	return &Solver{registry: partRegistry}
 }
 

@@ -1046,7 +1046,7 @@
   "26": {
     "01": {
       "sample": {
-        "file": "data/samples/26/01_sample.txt",
+        "file": "data/samples/26/01_sample_1.txt",
         "part1": { "result": 186276, "type": "int" },
         "part2": { "result": 193050, "type": "int" }
       },

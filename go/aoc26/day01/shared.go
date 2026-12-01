@@ -9,7 +9,7 @@ import (
 
 func parseInput(in io.Reader) (map[int]int, error) {
 	scanner := bufio.NewScanner(in)
-	counter := make(map[int]int)
+	counter := make(map[int]int, 512)
 	for scanner.Scan() {
 		var d int
 		for _, ch := range scanner.Bytes() {

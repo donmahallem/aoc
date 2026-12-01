@@ -11,7 +11,7 @@ import (
 
 func TestPart1(t *testing.T) {
 	t.Run("sample", func(t *testing.T) {
-		result, ok := test_utils.TestPartFromPath(t, "data/samples/26/01_sample.txt", day01.Part1)
+		result, ok := test_utils.TestPartFromPath(t, "data/samples/26/01_sample_1.txt", day01.Part1)
 		if !ok {
 			return
 		}
@@ -32,7 +32,7 @@ func TestPart1(t *testing.T) {
 
 func BenchmarkPart1(b *testing.B) {
 	b.Run("sample", func(b *testing.B) {
-		test_utils.BenchmarkPartFromPath(b, "data/samples/26/01_sample.txt", day01.Part1)
+		test_utils.BenchmarkPartFromPath(b, "data/samples/26/01_sample_1.txt", day01.Part1)
 	})
 	b.Run("full_data", func(b *testing.B) {
 		test_utils.BenchmarkPartFromPath(b, "data/full/26/01.txt", day01.Part1)
@@ -41,7 +41,7 @@ func BenchmarkPart1(b *testing.B) {
 
 func TestPart2(t *testing.T) {
 	t.Run("sample", func(t *testing.T) {
-		result, ok := test_utils.TestPartFromPath(t, "data/samples/26/01_sample.txt", day01.Part2)
+		result, ok := test_utils.TestPartFromPath(t, "data/samples/26/01_sample_1.txt", day01.Part2)
 		if !ok {
 			return
 		}
@@ -62,7 +62,7 @@ func TestPart2(t *testing.T) {
 
 func BenchmarkPart2(b *testing.B) {
 	b.Run("sample", func(b *testing.B) {
-		test_utils.BenchmarkPartFromPath(b, "data/samples/26/01_sample.txt", day01.Part2)
+		test_utils.BenchmarkPartFromPath(b, "data/samples/26/01_sample_1.txt", day01.Part2)
 	})
 	b.Run("full_data", func(b *testing.B) {
 		test_utils.BenchmarkPartFromPath(b, "data/full/26/01.txt", day01.Part2)

@@ -1074,7 +1074,7 @@
         "fullData": true,
         "file": "data/full/26/02.txt",
         "part1": { "result": 3930, "type": "int" },
-        "part2": { "result": 101112, "type": "int" }
+        "part2": { "result": 6433, "type": "int" }
       }
     }
   }

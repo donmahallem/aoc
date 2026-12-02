@@ -1056,6 +1056,26 @@
         "part1": { "result": 206750750, "type": "int" },
         "part2": { "result": 25145320, "type": "int" }
       }
+    },
+    "02": {
+      "sample_1": {
+        "input": "obbvb",
+        "part1": { "result": 16, "type": "int" }
+      },
+      "sample_2": {
+        "input": "vrvbvg",
+        "part2": { "result": 33, "type": "int" }
+      },
+      "sample_3": {
+        "input": "groovyyoyo",
+        "part2": { "result": 55, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/02.txt",
+        "part1": { "result": 3930, "type": "int" },
+        "part2": { "result": 101112, "type": "int" }
+      }
     }
   }
 }

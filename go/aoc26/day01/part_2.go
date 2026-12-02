@@ -2,7 +2,7 @@ package day01
 
 import (
 	"io"
-	"slices"
+	"math"
 )
 
 func Part2(in io.Reader) (any, error) {
@@ -10,12 +10,25 @@ func Part2(in io.Reader) (any, error) {
 	if err != nil {
 		return nil, err
 	}
-	keys := make([]int, 0, len(data))
-	for k := range data {
-		keys = append(keys, k)
+	var v1, v2, v3 int = math.MaxInt, math.MaxInt, math.MaxInt
+	var k1, k2, k3 int
+	for k, c := range data {
+		if c < v1 {
+			v3 = v2
+			v2 = v1
+			v1 = c
+			k3 = k2
+			k2 = k1
+			k1 = k
+		} else if c < v2 {
+			v3 = v2
+			v2 = c
+			k3 = k2
+			k2 = k
+		} else if c < v3 {
+			v3 = c
+			k3 = k
+		}
 	}
-	slices.SortFunc(keys, func(a, b int) int {
-		return data[a] - data[b]
-	})
-	return keys[0] * keys[1] * keys[2], nil
+	return k1 * k2 * k3, nil
 }

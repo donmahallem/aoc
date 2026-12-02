@@ -79,8 +79,11 @@ jobs:
           token: ${{ secrets.CODECOV_TOKEN }}
       - name: Benchmark Go
         if: github.event_name == 'push'
+        env:
+          BENCH_FLAGS: ${{ github.ref != 'refs/heads/main' && '-benchtime 0.05s' || '' }}
         run: |
-          go test ./... --json -bench . | go run ./cmd/convert_benchmark > go_benchmark.json
+          set -o pipefail
+          go test ./... -run=^$ -json $BENCH_FLAGS -bench . | go run ./cmd/convert_benchmark > go_benchmark.json
       - name: Upload Go Benchmark Artifact
         if: github.event_name == 'push'
         uses: actions/upload-artifact@v7

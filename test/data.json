@@ -1119,7 +1119,7 @@
         "fullData": true,
         "file": "data/full/26/04.txt",
         "part1": { "result": 8119, "type": "int" },
-        "part2": { "result": 1696, "type": "int" }
+        "part2": { "result": 1610, "type": "int" }
       }
     }
   }

@@ -1076,6 +1076,51 @@
         "part1": { "result": 3930, "type": "int" },
         "part2": { "result": 6433, "type": "int" }
       }
+    },
+    "03": {
+      "sample_1": {
+        "file": "data/samples/26/03_sample_1.txt",
+        "part1": { "result": 1, "type": "int" },
+        "part2": { "result": 5, "type": "int" }
+      },
+      "sample_2": {
+        "file": "data/samples/26/03_sample_2.txt",
+        "part1": { "result": 2, "type": "int" }
+      },
+      "sample_3": {
+        "file": "data/samples/26/03_sample_3.txt",
+        "part1": { "result": 30, "type": "int" }
+      },
+      "sample_4": {
+        "file": "data/samples/26/03_sample_4.txt",
+        "part2": { "result": 1, "type": "int" }
+      },
+      "sample_5": {
+        "file": "data/samples/26/03_sample_5.txt",
+        "part2": { "result": 6, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/03.txt",
+        "part1": { "result": 366, "type": "int" },
+        "part2": { "result": 1696, "type": "int" }
+      }
+    },
+    "04": {
+      "sample_1": {
+        "file": "data/samples/26/04_sample_1.txt",
+        "part1": { "result": 16, "type": "int" }
+      },
+      "sample_2": {
+        "file": "data/samples/26/04_sample_2.txt",
+        "part2": { "result": 16, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/04.txt",
+        "part1": { "result": 8119, "type": "int" },
+        "part2": { "result": 1696, "type": "int" }
+      }
     }
   }
 }

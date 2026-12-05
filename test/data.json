@@ -1121,6 +1121,19 @@
         "part1": { "result": 8119, "type": "int" },
         "part2": { "result": 1610, "type": "int" }
       }
+    },
+    "05": {
+      "sample_1": {
+        "file": "data/samples/26/05_sample_1.txt",
+        "part1": { "result": 4268, "type": "int" },
+        "part2": { "result": 35332647, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/05.txt",
+        "part1": { "result": 21813, "type": "int" },
+        "part2": { "result": 41811222, "type": "int" }
+      }
     }
   }
 }

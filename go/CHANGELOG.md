@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.6.0](https://github.com/donmahallem/aoc/compare/aoc-go-v0.5.0...aoc-go-v0.6.0) (2026-12-05)
+
+
+### Features
+
+* **go:** add aoc21 day 12 ([#445](https://github.com/donmahallem/aoc/issues/445)) ([b1bbde5](https://github.com/donmahallem/aoc/commit/b1bbde5b59704b7d22e1922f3a553c7cedc5e5ed))
+* **go:** add aoc26 day01 ([#448](https://github.com/donmahallem/aoc/issues/448)) ([7535f00](https://github.com/donmahallem/aoc/commit/7535f0031aede959fbd44ce1b507073b83b04063))
+* **go:** add go aoc21 day11 ([#441](https://github.com/donmahallem/aoc/issues/441)) ([57135cd](https://github.com/donmahallem/aoc/commit/57135cdda7b8a03686d2bd48ef418730d3b48589))
+* **go:** add option to pass version to build ([#442](https://github.com/donmahallem/aoc/issues/442)) ([709feaf](https://github.com/donmahallem/aoc/commit/709feaff2270c353860d3cfeaab9c89cbbddff7d))
+* **python:** add aoc26 day01 ([#449](https://github.com/donmahallem/aoc/issues/449)) ([ca839d5](https://github.com/donmahallem/aoc/commit/ca839d54441cc979b0a5a4b479b392df623f10d9))
+
+
+### Performance Improvements
+
+* **go:** improve aoc26 day01 ([#450](https://github.com/donmahallem/aoc/issues/450)) ([c88a675](https://github.com/donmahallem/aoc/commit/c88a675a0aba754b5875565c2df76da9f194386f))
+
 ## [0.5.0](https://github.com/donmahallem/aoc/compare/aoc-go-v0.4.0...aoc-go-v0.5.0) (2026-11-28)
 
 

@@ -1134,6 +1134,43 @@
         "part1": { "result": 21813, "type": "int" },
         "part2": { "result": 41811222, "type": "int" }
       }
+    },
+    "06": {
+      "sample_1": {
+        "file": "data/samples/26/06_sample_1.txt",
+        "part1": { "result": 6, "type": "int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/06.txt",
+        "part1": { "result": 1480, "type": "int" },
+        "part2": { "result": [38, 37], "type": "[]int" }
+      }
+    },
+    "07": {
+      "sample_1": {
+        "file": "data/samples/26/07_sample_1.txt",
+        "part1": { "result": [10185, 13797], "type": "[]int" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/07.txt",
+        "part1": { "result": [19154, 14022], "type": "[]int" },
+        "part2": { "result": [11472, 12765], "type": "[]int" }
+      }
+    },
+    "08": {
+      "sample_1": {
+        "file": "data/samples/26/08_sample_1.txt",
+        "part1": { "result": "dceacbed", "type": "string" },
+        "part2": { "result": "edebcaac", "type": "string" }
+      },
+      "full_data": {
+        "fullData": true,
+        "file": "data/full/26/08.txt",
+        "part1": { "result": "wsqgsvgdwsvmtdws", "type": "string" },
+        "part2": { "result": "qgmtddgvmtdwsqgm", "type": "string" }
+      }
     }
   }
 }

@@ -28,8 +28,9 @@ def parse_input(input: typing.TextIO) -> InputData:
 
 def resolve(data: InputData) -> str:
     resolved = ""
+    seed_len = len(data.seed)
     for i in range(data.offset - 1, data.offset - 1 + data.length):
-        resolved_index = resolve_index(i, len(data.seed))
+        resolved_index = resolve_index(i, seed_len)
         resolved += data.seed[resolved_index]
     return resolved
 
@@ -44,11 +45,7 @@ def gauss(base_len: int, offset: int, length: int) -> tuple[int, int]:
 def resolve_index(index_at: int, seed_len: int) -> int:
     while index_at >= seed_len:
         offset = index_at - seed_len + 1
-        k = math.floor(math.sqrt(8 * offset))
-        while k * (k + 1) // 2 < offset:
-            k += 1
-        while (k - 1) * k // 2 >= offset:
-            k -= 1
+        k = (math.isqrt(8 * offset - 7) + 1) // 2
 
         dest_start = seed_len + (k - 1) * k // 2
         pos = index_at - dest_start
